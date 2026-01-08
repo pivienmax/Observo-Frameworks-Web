@@ -1,0 +1,32 @@
+
+<div>
+    <div>
+        <h1>Liste des animaux</h1>
+        <hr>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Nom</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for animal in animals %}
+                    <tr>
+                        <td>{{ animal.nom_commun }}</td>
+                        <td>{{ animal.description|slice:":20" }}{% if consultation.description|length > 20 %}...{% endif %}</td>
+                        <td>
+                            <a href="{% url 'animal' animal.id %}" class="btn btn-sm btn-primary">Voir</a>
+                        </td>
+                    </tr>
+                    {% empty %}
+                    <tr>
+                        <td class="text-center">Aucun animal trouvé.</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
