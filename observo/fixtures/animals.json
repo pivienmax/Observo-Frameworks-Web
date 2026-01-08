@@ -1,0 +1,162 @@
+[
+    {
+        "model": "observo.animal",
+        "pk": 1,
+        "fields": {
+            "nom_commun": "Renard roux",
+            "nom_savant": "Vulpes vulpes",
+            "embranchement": "Chordata",
+            "classe": "Mammalia",
+            "ordre": "Carnivora",
+            "sous_ordre": "Caniformia",
+            "famille": "Canidae",
+            "genre": "Vulpes",
+            "statut_conservation": "LC",
+            "description": "Le renard roux est l'espèce de renard la plus répandue. Il se distingue par son pelage roux, son ventre blanc et sa queue touffue."
+        }
+    },
+    {
+        "model": "observo.animal",
+        "pk": 2,
+        "fields": {
+            "nom_commun": "Loup gris",
+            "nom_savant": "Canis lupus",
+            "embranchement": "Chordata",
+            "classe": "Mammalia",
+            "ordre": "Carnivora",
+            "sous_ordre": "Caniformia",
+            "famille": "Canidae",
+            "genre": "Canis",
+            "statut_conservation": "LC",
+            "description": "Le loup gris est le plus commun des loups. C'est un prédateur social vivant en meutes hiérarchisées."
+        }
+    },
+    {
+        "model": "observo.animal",
+        "pk": 3,
+        "fields": {
+            "nom_commun": "Panda géant",
+            "nom_savant": "Ailuropoda melanoleuca",
+            "embranchement": "Chordata",
+            "classe": "Mammalia",
+            "ordre": "Carnivora",
+            "sous_ordre": "Caniformia",
+            "famille": "Ursidae",
+            "genre": "Ailuropoda",
+            "statut_conservation": "VU",
+            "description": "Le panda géant est un ours herbivore endémique de Chine centrale, connu pour son régime alimentaire constitué à 99% de bambou."
+        }
+    },
+    {
+        "model": "observo.animal",
+        "pk": 4,
+        "fields": {
+            "nom_commun": "Tigre de Sumatra",
+            "nom_savant": "Panthera tigris sumatrae",
+            "embranchement": "Chordata",
+            "classe": "Mammalia",
+            "ordre": "Carnivora",
+            "sous_ordre": "Feliformia",
+            "famille": "Felidae",
+            "genre": "Panthera",
+            "statut_conservation": "CR",
+            "description": "Le tigre de Sumatra est la plus petite sous-espèce de tigre encore vivante. Il est en danger critique d'extinction."
+        }
+    },
+    {
+        "model": "observo.animal",
+        "pk": 5,
+        "fields": {
+            "nom_commun": "Grand requin blanc",
+            "nom_savant": "Carcharodon carcharias",
+            "embranchement": "Chordata",
+            "classe": "Chondrichthyes",
+            "ordre": "Lamniformes",
+            "sous_ordre": null,
+            "famille": "Lamnidae",
+            "genre": "Carcharodon",
+            "statut_conservation": "VU",
+            "description": "Le grand requin blanc est l'un des plus grands poissons prédateurs. On le trouve dans les eaux tempérées de tous les océans."
+        }
+    },
+    {
+        "model": "observo.animal",
+        "pk": 6,
+        "fields": {
+            "nom_commun": "Aigle royal",
+            "nom_savant": "Aquila chrysaetos",
+            "embranchement": "Chordata",
+            "classe": "Aves",
+            "ordre": "Accipitriformes",
+            "sous_ordre": null,
+            "famille": "Accipitridae",
+            "genre": "Aquila",
+            "statut_conservation": "LC",
+            "description": "L'aigle royal est un rapace diurne de grande envergure. Il est l'un des oiseaux de proie les plus connus de l'hémisphère nord."
+        }
+    },
+    {
+        "model": "observo.animal",
+        "pk": 7,
+        "fields": {
+            "nom_commun": "Grenouille dorée",
+            "nom_savant": "Phyllobates terribilis",
+            "embranchement": "Chordata",
+            "classe": "Amphibia",
+            "ordre": "Anura",
+            "sous_ordre": "Neobatrachia",
+            "famille": "Dendrobatidae",
+            "genre": "Phyllobates",
+            "statut_conservation": "EN",
+            "description": "Cette grenouille endémique de Colombie est considérée comme l'un des animaux les plus venimeux au monde."
+        }
+    },
+    {
+        "model": "observo.animal",
+        "pk": 8,
+        "fields": {
+            "nom_commun": "Ornithorynque",
+            "nom_savant": "Ornithorhynchus anatinus",
+            "embranchement": "Chordata",
+            "classe": "Mammalia",
+            "ordre": "Monotremata",
+            "sous_ordre": null,
+            "famille": "Ornithorhynchidae",
+            "genre": "Ornithorhynchus",
+            "statut_conservation": "NT",
+            "description": "L'ornithorynque est un mammifère semi-aquatique endémique de l'est de l'Australie. C'est l'un des rares mammifères qui pond des œufs."
+        }
+    },
+    {
+        "model": "observo.animal",
+        "pk": 9,
+        "fields": {
+            "nom_commun": "Abeille européenne",
+            "nom_savant": "Apis mellifera",
+            "embranchement": "Arthropoda",
+            "classe": "Insecta",
+            "ordre": "Hymenoptera",
+            "sous_ordre": "Apocrita",
+            "famille": "Apidae",
+            "genre": "Apis",
+            "statut_conservation": "DD",
+            "description": "L'abeille à miel domestique. Elle joue un rôle crucial dans la pollinisation des plantes."
+        }
+    },
+    {
+        "model": "observo.animal",
+        "pk": 10,
+        "fields": {
+            "nom_commun": "Tortue luth",
+            "nom_savant": "Dermochelys coriacea",
+            "embranchement": "Chordata",
+            "classe": "Reptilia",
+            "ordre": "Testudines",
+            "sous_ordre": "Cryptodira",
+            "famille": "Dermochelyidae",
+            "genre": "Dermochelys",
+            "statut_conservation": "VU",
+            "description": "La tortue luth est la plus grande des tortues marines. Sa carapace n'est pas osseuse mais recouverte d'une peau coriace."
+        }
+    }
+]
