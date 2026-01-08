@@ -28,3 +28,14 @@ class Animal(models.Model):
 
     def __str__(self):
         return self.nom_commun
+
+class Observ(models.Model):
+    
+    date = models.DateTimeField(auto_now_add=True)
+    latitude = models.DecimalField(max_digits=9, decimal_places=6)
+    longitude = models.DecimalField(max_digits=9, decimal_places=6)
+    animal = models.ForeignKey(Animal, on_delete=models.CASCADE)
+    description = models.TextField()
+
+    def __str__(self):
+        return self.animal.nom_commun
