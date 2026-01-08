@@ -26,6 +26,9 @@
                 <h2>Description :</h2>
                 <p>{{ animal.description }}</p>
             <div class="card-footer">
+                <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-sm btn-danger">Supprimer</a><br>
+
+
                 <a href="{% url 'animal_list' %}" class="btn btn-secondary">Retour à la liste</a>
                 
             </div>

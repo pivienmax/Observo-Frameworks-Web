@@ -1,0 +1,34 @@
+
+<div class="row mt-4">
+    <div class="col-md-8 offset-md-2">
+        <h1>Supprimer un Animal</h1>
+        <hr>
+        
+        <div class="alert alert-danger" role="alert">
+            <h4 class="alert-heading">⚠️ Confirmation de suppression</h4>
+            <p>Êtes-vous sûr de vouloir supprimer cet Animal de la liste ?</p>
+        </div>
+        
+        <div class="card">
+            <div class="card-header bg-danger text-white">
+                <h5>Animal à supprimer</h5>
+            </div>
+            <div class="card-body">
+                <p><strong>Nom commun :</strong> {{ animal.nom_commun }}</p>
+                <p><strong>Nom savant :</strong> {{ animal.nom_savant }}</p>
+                <p><strong>Embranchement :</strong> {{ animal.embranchement }}</p>
+                <p><strong>Ordre :</strong> {{ animal.ordre }}</p>
+                <p><strong>Sous Ordre :</strong> {{ animal.sous_ordre }}</p>
+                <p><strong>Famille :</strong> {{ animal.famille }}</p>
+                <p><strong>Genre :</strong> {{ animal.genre }}</p>
+            </div>
+        </div>
+        
+        <form method="post" class="mt-4">
+            {% csrf_token %}
+            <button type="submit" class="btn btn-danger">Confirmer la suppression</button>
+            <a href="{% url 'animal_list' %}" class="btn btn-secondary">Annuler</a>
+        </form>
+    </div>
+</div>
+

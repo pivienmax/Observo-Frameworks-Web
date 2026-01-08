@@ -2,6 +2,7 @@ from django.shortcuts import render
 from observo.models import *
 from observo.forms import *
 from django.http import HttpResponseRedirect
+from django.shortcuts import render, get_object_or_404, redirect
 
 
 
@@ -26,3 +27,25 @@ def newAnimal(request):
     else:
         form = AnimalForm()
     return render(request, "new_Animal.html", {"form": form, "button_label": "Ajouter"})
+
+
+def editAnimal(request, animal_id):
+    animal = get_object_or_404(Animal, pk=animal_id)
+    if request.method == "POST":
+        form = AnimalForm(request.POST, instance=animal)
+        if form.is_valid():
+            ani = form.save(commit=False)
+            ani.save()
+            return redirect("animal", animal_id=id)
+    else:
+        form = AnimalForm(instance=animal)
+    return render(request, "new_Animal.html", {"form": form, "button_label": "Modifier"})
+
+
+def deleteAnimal(request, animal_id):
+    animal = Animal.objects.get(pk=animal_id)
+    if request.method == "POST":
+        animal.delete()
+        return HttpResponseRedirect('/animals')
+    return render(request, "deleteAnimal.html", {"animal": animal})
+

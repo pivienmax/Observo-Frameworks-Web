@@ -20,6 +20,7 @@
                         <td>{{ animal.description|slice:":20" }}{% if consultation.description|length > 20 %}...{% endif %}</td>
                         <td>
                             <a href="{% url 'animal' animal.id %}" class="btn btn-sm btn-primary">Voir</a>
+                            <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-sm btn-danger">Supprimer</a>
                         </td>
                     </tr>
                     {% empty %}
