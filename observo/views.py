@@ -36,7 +36,7 @@ def editAnimal(request, animal_id):
         if form.is_valid():
             ani = form.save(commit=False)
             ani.save()
-            return redirect("animal", animal_id=id)
+            return redirect("animal", animal_id=animal_id)
     else:
         form = AnimalForm(instance=animal)
     return render(request, "new_Animal.html", {"form": form, "button_label": "Modifier"})
