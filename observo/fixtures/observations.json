@@ -1,0 +1,552 @@
+[
+    {
+        "model": "observo.observation",
+        "pk": 1,
+        "fields": {
+            "animal": 1,
+            "date": "2024-03-12T06:45:00Z",
+            "latitude": "45.764043",
+            "longitude": "4.835659",
+            "description": "Individu solitaire aperçu en train de muloter dans un champ fauché."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 2,
+        "fields": {
+            "animal": 9,
+            "date": "2024-04-05T14:15:00Z",
+            "latitude": "48.856600",
+            "longitude": "2.352200",
+            "description": "Butinage actif sur pissenlits. Pollen visible sur les pattes arrières."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 3,
+        "fields": {
+            "animal": 1,
+            "date": "2024-04-10T22:00:00Z",
+            "latitude": "45.188500",
+            "longitude": "5.724500",
+            "description": "Traversée de route départementale, animal semblant en bonne santé."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 4,
+        "fields": {
+            "animal": 6,
+            "date": "2024-05-01T10:30:00Z",
+            "latitude": "42.956600",
+            "longitude": "0.123400",
+            "description": "Vol plané circulaire à haute altitude. Conditions météo dégagées."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 5,
+        "fields": {
+            "animal": 2,
+            "date": "2024-05-15T03:45:00Z",
+            "latitude": "44.200000",
+            "longitude": "6.800000",
+            "description": "Hurlements distincts entendus vers le nord-est. Aucun contact visuel."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 6,
+        "fields": {
+            "animal": 9,
+            "date": "2024-05-20T13:00:00Z",
+            "latitude": "47.218400",
+            "longitude": "-1.553600",
+            "description": "Essaimage naturel observé sur une branche basse de tilleul."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 7,
+        "fields": {
+            "animal": 1,
+            "date": "2024-06-02T19:30:00Z",
+            "latitude": "49.443200",
+            "longitude": "1.099900",
+            "description": "Adulte observé en lisière de forêt, comportement craintif."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 8,
+        "fields": {
+            "animal": 6,
+            "date": "2024-06-10T11:45:00Z",
+            "latitude": "45.923400",
+            "longitude": "6.869000",
+            "description": "Posé sur un promontoire rocheux, plumage sombre (juvénile ?)."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 9,
+        "fields": {
+            "animal": 10,
+            "date": "2024-06-25T16:20:00Z",
+            "latitude": "16.250000",
+            "longitude": "-61.500000",
+            "description": "Remontée en surface pour respirer, observée depuis le bateau."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 10,
+        "fields": {
+            "animal": 1,
+            "date": "2024-07-01T06:00:00Z",
+            "latitude": "50.629200",
+            "longitude": "3.057300",
+            "description": "Déplacement rapide le long de la haie. Pelage d'été."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 11,
+        "fields": {
+            "animal": 9,
+            "date": "2024-07-05T12:10:00Z",
+            "latitude": "43.296500",
+            "longitude": "5.369800",
+            "description": "Plusieurs individus s'abreuvant au bord d'une flaque."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 12,
+        "fields": {
+            "animal": 2,
+            "date": "2024-07-12T23:50:00Z",
+            "latitude": "45.000000",
+            "longitude": "6.500000",
+            "description": "Passage devant piège photo #12. Loup mâle adulte probable."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 13,
+        "fields": {
+            "animal": 7,
+            "date": "2024-07-15T15:30:00Z",
+            "latitude": "4.600000",
+            "longitude": "-74.080000",
+            "description": "Spécimen caché sous une feuille morte, milieu très humide."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 14,
+        "fields": {
+            "animal": 1,
+            "date": "2024-07-20T21:15:00Z",
+            "latitude": "48.117300",
+            "longitude": "-1.677800",
+            "description": "Yeux brillants repérés à la lampe torche. Fuite immédiate."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 15,
+        "fields": {
+            "animal": 3,
+            "date": "2024-07-22T10:00:00Z",
+            "latitude": "47.247000",
+            "longitude": "1.355000",
+            "description": "Observation en parc zoologique. Repos sur plateforme en bois."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 16,
+        "fields": {
+            "animal": 6,
+            "date": "2024-07-28T09:45:00Z",
+            "latitude": "44.500000",
+            "longitude": "2.500000",
+            "description": "Deux individus en interaction aérienne (parade ou conflit territorial)."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 17,
+        "fields": {
+            "animal": 9,
+            "date": "2024-08-01T14:20:00Z",
+            "latitude": "46.160300",
+            "longitude": "-1.151100",
+            "description": "Forte activité sur massif de lavandes."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 18,
+        "fields": {
+            "animal": 1,
+            "date": "2024-08-05T07:10:00Z",
+            "latitude": "47.400000",
+            "longitude": "0.600000",
+            "description": "Renardeau jouant à l'entrée du terrier."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 19,
+        "fields": {
+            "animal": 5,
+            "date": "2024-08-10T11:00:00Z",
+            "latitude": "-33.924900",
+            "longitude": "18.424100",
+            "description": "Aileron dorsal visible à environ 50m de l'embarcation."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 20,
+        "fields": {
+            "animal": 2,
+            "date": "2024-08-12T08:20:00Z",
+            "latitude": "44.600000",
+            "longitude": "6.900000",
+            "description": "Empreintes fraîches dans la boue (taille 10cm x 8cm)."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 21,
+        "fields": {
+            "animal": 4,
+            "date": "2024-08-15T16:40:00Z",
+            "latitude": "51.507400",
+            "longitude": "-0.127800",
+            "description": "Animal captif, stéréotypies de marche observées."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 22,
+        "fields": {
+            "animal": 9,
+            "date": "2024-08-18T13:00:00Z",
+            "latitude": "43.604700",
+            "longitude": "1.444200",
+            "description": "Individu fatigué trouvé au sol, nourri avec eau sucrée."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 23,
+        "fields": {
+            "animal": 1,
+            "date": "2024-08-20T20:30:00Z",
+            "latitude": "48.573400",
+            "longitude": "7.752100",
+            "description": "Traversée furtive d'un sentier forestier."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 24,
+        "fields": {
+            "animal": 8,
+            "date": "2024-08-25T10:00:00Z",
+            "latitude": "-33.868800",
+            "longitude": "151.209300",
+            "description": "Plongée observée dans une crique calme. Remontée 30s plus tard."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 25,
+        "fields": {
+            "animal": 6,
+            "date": "2024-09-01T15:15:00Z",
+            "latitude": "45.050000",
+            "longitude": "3.800000",
+            "description": "Piqué rapide sur une proie au sol (marmotte probable)."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 26,
+        "fields": {
+            "animal": 1,
+            "date": "2024-09-05T06:50:00Z",
+            "latitude": "49.119300",
+            "longitude": "6.175700",
+            "description": "Surpris en train de marquer son territoire."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 27,
+        "fields": {
+            "animal": 10,
+            "date": "2024-09-10T23:45:00Z",
+            "latitude": "5.000000",
+            "longitude": "-52.000000",
+            "description": "Début de ponte sur la plage. Observation respectueuse sans lumière."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 28,
+        "fields": {
+            "animal": 9,
+            "date": "2024-09-12T12:00:00Z",
+            "latitude": "47.902900",
+            "longitude": "1.909000",
+            "description": "Butinage sur asteracées."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 29,
+        "fields": {
+            "animal": 2,
+            "date": "2024-09-20T02:00:00Z",
+            "latitude": "44.100000",
+            "longitude": "7.100000",
+            "description": "Silhouette caractéristique observée à la jumelle thermique (dist. 400m)."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 30,
+        "fields": {
+            "animal": 1,
+            "date": "2024-10-01T18:30:00Z",
+            "latitude": "48.000000",
+            "longitude": "0.200000",
+            "description": "Animal longeant une clôture agricole."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 31,
+        "fields": {
+            "animal": 6,
+            "date": "2024-10-05T14:00:00Z",
+            "latitude": "42.500000",
+            "longitude": "1.500000",
+            "description": "Vol d'ascendance thermique au-dessus des crêtes."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 32,
+        "fields": {
+            "animal": 9,
+            "date": "2024-10-10T11:20:00Z",
+            "latitude": "43.710200",
+            "longitude": "7.262000",
+            "description": "Vol stationnaire devant une cavité murale."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 33,
+        "fields": {
+            "animal": 1,
+            "date": "2024-10-15T08:15:00Z",
+            "latitude": "44.837800",
+            "longitude": "-0.579200",
+            "description": "Observation inhabituelle en milieu urbain, proche parc."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 34,
+        "fields": {
+            "animal": 5,
+            "date": "2024-10-20T10:00:00Z",
+            "latitude": "-34.000000",
+            "longitude": "18.500000",
+            "description": "Approche curieuse de la cage de plongée. Femelle adulte."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 35,
+        "fields": {
+            "animal": 1,
+            "date": "2024-11-01T21:45:00Z",
+            "latitude": "50.600000",
+            "longitude": "3.100000",
+            "description": "Individu fouillant des sacs poubelles laissés au sol."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 36,
+        "fields": {
+            "animal": 2,
+            "date": "2024-11-05T01:30:00Z",
+            "latitude": "45.200000",
+            "longitude": "5.800000",
+            "description": "Crotte fraîche contenant des poils, prélevée pour analyse."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 37,
+        "fields": {
+            "animal": 9,
+            "date": "2024-11-10T13:45:00Z",
+            "latitude": "43.500000",
+            "longitude": "5.000000",
+            "description": "Activité réduite à l'entrée de la ruche (froid)."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 38,
+        "fields": {
+            "animal": 6,
+            "date": "2024-11-15T12:30:00Z",
+            "latitude": "44.000000",
+            "longitude": "4.000000",
+            "description": "Perché au sommet d'un conifère mort."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 39,
+        "fields": {
+            "animal": 1,
+            "date": "2024-11-20T17:00:00Z",
+            "latitude": "48.200000",
+            "longitude": "-2.500000",
+            "description": "Pelage semblant comporter des zones de gale."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 40,
+        "fields": {
+            "animal": 3,
+            "date": "2024-12-01T14:15:00Z",
+            "latitude": "47.247000",
+            "longitude": "1.355100",
+            "description": "Consommation de bambou, posture assise."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 41,
+        "fields": {
+            "animal": 1,
+            "date": "2024-12-05T08:00:00Z",
+            "latitude": "49.000000",
+            "longitude": "2.000000",
+            "description": "Trottine sur le bas-côté, indifférent au véhicule."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 42,
+        "fields": {
+            "animal": 9,
+            "date": "2025-01-02T12:00:00Z",
+            "latitude": "-21.115100",
+            "longitude": "55.536400",
+            "description": "Observation opportuniste lors d'une randonnée."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 43,
+        "fields": {
+            "animal": 4,
+            "date": "2025-01-15T15:30:00Z",
+            "latitude": "-0.900000",
+            "longitude": "100.400000",
+            "description": "Grattage de tronc d'arbre (marquage territorial)."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 44,
+        "fields": {
+            "animal": 1,
+            "date": "2025-02-01T19:00:00Z",
+            "latitude": "45.750000",
+            "longitude": "4.850000",
+            "description": "Furtif, queue touffue bien visible."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 45,
+        "fields": {
+            "animal": 6,
+            "date": "2025-02-10T11:00:00Z",
+            "latitude": "45.500000",
+            "longitude": "6.000000",
+            "description": "Attaque manquée sur un lièvre variable."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 46,
+        "fields": {
+            "animal": 2,
+            "date": "2025-02-20T03:00:00Z",
+            "latitude": "44.300000",
+            "longitude": "6.700000",
+            "description": "Groupe de 3 individus en déplacement dans la neige."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 47,
+        "fields": {
+            "animal": 1,
+            "date": "2025-03-01T07:30:00Z",
+            "latitude": "48.110000",
+            "longitude": "-1.680000",
+            "description": "Endormi au soleil près d'une souche."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 48,
+        "fields": {
+            "animal": 9,
+            "date": "2025-03-10T13:15:00Z",
+            "latitude": "43.600000",
+            "longitude": "3.880000",
+            "description": "Premières sorties de printemps."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 49,
+        "fields": {
+            "animal": 5,
+            "date": "2025-03-15T09:00:00Z",
+            "latitude": "-34.500000",
+            "longitude": "19.000000",
+            "description": "Grand spécimen, cicatrices visibles sur le flanc gauche."
+        }
+    },
+    {
+        "model": "observo.observation",
+        "pk": 50,
+        "fields": {
+            "animal": 1,
+            "date": "2025-03-20T18:45:00Z",
+            "latitude": "45.700000",
+            "longitude": "4.900000",
+            "description": "Vu traversant un jardin privé."
+        }
+    }
+]
