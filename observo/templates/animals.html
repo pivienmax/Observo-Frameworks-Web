@@ -1,0 +1,30 @@
+
+<div class="row mt-4">
+    <div class="col-md-12">
+        <h1>Détails de l'animal</h1>
+        <hr>
+        
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h2>Animal : {{ animal.nom_commun }}</h2>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p><strong>Nom savant :</strong> {{ animal.nom_savant }}</p>
+                        <p><strong>Embranchement :</strong> {{ animal.embranchement }}</p>
+                        <p><strong>Ordre :</strong> {{ animal.ordre }}</p>
+                        <p><strong>Sous Ordre :</strong> {{ animal.sous_ordre }}</p>
+                        <p><strong>Famille :</strong> {{ animal.famille }}</p>
+                        <p><strong>Genre :</strong> {{ animal.genre }}</p>
+                    </div>
+                    <div class="col-md-6">
+                        <p><strong>Statut de conservation :</strong> {{ animal.statut_conservation }}</p>
+                    </div>
+                </div>
+                <hr>
+                <h2>Description :</h2>
+                <p>{{ animal.description }}</p>
+        </div>
+    </div>
+</div>

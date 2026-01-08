@@ -6,4 +6,5 @@ from . import views
 urlpatterns = [
     path('', RedirectView.as_view(url='about', permanent=False), name='about'),
     path('about/', views.about, name='about'),
+    path("animals/<int:animal_id>/", views.animal, name="animal")
 ]
