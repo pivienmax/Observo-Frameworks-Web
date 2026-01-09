@@ -1,35 +1,24 @@
 {% extends 'base.html' %}
+{% load django_bootstrap5 %}
 
 {% block content %}
-<!DOCTYPE html>
-<html lang="fr">
-
-<head>
-    <title>Bonnes Lectures</title>
-    <meta charset="utf-8" />
-    <link rel="stylesheet" href="style.css" />
-</head>
-
-<body>
-
-    <h1>Observations</h1>
-
-    <h2>Voulez-vous supprimer cette observation?</h2>
-    <ul>
-        <li>Nom : {{ observation.animal.nom_commun }}</li>
-        <li>Date : {{ observation.date }}</li>
-        <li>Latitude : {{ observation.latitude }}</li>
-        <li>Longitude : {{ observation.longitude }}</li>
-        <li>Description : {{ observation.description }}</li>
-    </ul>
-
-    <form method="post" class="form">
-        {% csrf_token %}
-        <button type="submit" value="Effacer" class="button">Confirmer la suppression</button>
-    </form>
-    <p> <a href="{% url 'afficherObservations' %}">Retour</a></p>
-
-</body>
-
-</html>
+<div class="row justify-content-center mt-5">
+    <div class="col-md-6">
+        <div class="card border-danger">
+            <div class="card-header bg-danger text-white">
+                ⚠️ Confirmation de suppression
+            </div>
+            <div class="card-body text-center">
+                <h5 class="card-title">Êtes-vous sûr de vouloir supprimer "{{ observation.nom_commun }}" ?</h5>
+                <p class="card-text text-muted">Cette action est irréversible.</p>
+                
+                <form method="post" class="mt-4">
+                    {% csrf_token %}
+                    <a href="{% url 'afficherObservations' %}" class="btn btn-secondary me-2">Annuler</a>
+                    <button type="submit" class="btn btn-danger">Oui, supprimer</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
 {% endblock %}

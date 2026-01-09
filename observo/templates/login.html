@@ -1,29 +1,24 @@
 {% extends 'base.html' %}
+{% load django_bootstrap5 %}
 
 {% block content %}
-
-<div class="login-box">
-    <h2>Connexion</h2>
-
-    <form method="post">
-        {% csrf_token %}
-        
-        {% if form.errors %}
-            <p style="color: red;">Identifiant ou mot de passe incorrect.</p>
-        {% endif %}
-
-        {{ form.as_p }}
-
-        {% if request.GET.next %}
-            <input type="hidden" name="next" value="{{ request.GET.next }}">
-        {% endif %}
-
-        <button type="submit">Se connecter</button>
-    </form>
-
-    <hr>
-    <p>
-        Pas encore inscrit ? <a href="{% url 'signup' %}">Créer un compte</a>
-    </p>
+<div class="row justify-content-center mt-5">
+    <div class="col-md-4">
+        <div class="card shadow-sm">
+            <div class="card-body p-4">
+                <h3 class="text-center mb-4">Connexion</h3>
+                <form method="post">
+                    {% csrf_token %}
+                    {% bootstrap_form form show_label=False %}
+                    <div class="d-grid mt-3">
+                        {% bootstrap_button "Se connecter" button_type="submit" button_class="btn-primary" %}
+                    </div>
+                </form>
+            </div>
+            <div class="card-footer text-center bg-white">
+                Pas encore de compte ? <a href="{% url 'signup' %}">S'inscrire</a>
+            </div>
+        </div>
+    </div>
 </div>
 {% endblock %}

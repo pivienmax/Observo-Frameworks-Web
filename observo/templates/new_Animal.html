@@ -1,23 +1,22 @@
 {% extends 'base.html' %}
+{% load django_bootstrap5 %}
 
 {% block content %}
-<div>
-    <div>
-        <h1>{{ button_label }} un Animal</h1>
-        <hr>
-
-        <div>
-            <div>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h3 class="card-title h5 mb-0">
+                    {% if form.instance.pk %}Modifier{% else %}Ajouter{% endif %} un Animal
+                </h3>
+            </div>
+            <div class="card-body">
                 <form method="post">
                     {% csrf_token %}
-                        {{ form }}
-                    <div style="margin-top: 1rem;">
-                        <button type="submit">
-                            {{ button_label }}
-                        </button>
-                        <a href="{% url 'animal_list' %}">
-                            Annuler
-                        </a>
+                    {% bootstrap_form form %}
+                    <div class="d-grid gap-2 mt-4">
+                        {% bootstrap_button "Enregistrer" button_type="submit" button_class="btn-success" %}
+                        <a href="{% url 'animal_list' %}" class="btn btn-light border">Annuler</a>
                     </div>
                 </form>
             </div>

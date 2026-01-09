@@ -1,49 +1,42 @@
 {% extends 'base.html' %}
+{% load django_bootstrap5 %}
 
 {% block content %}
-
-<div>
-    <div>
-        <h1>Liste des animaux</h1>
-        <hr>
-        {% if user.is_superuser %}
-            <a href="{% url 'newAnimal' %}" class="btn btn-success mb-3">➕ Ajouter un Animal</a>
-        {% endif %}
-
-        <div class="table-responsive">
-            <table class="table table-striped table-hover">
-                <thead class="table-dark">
-                    <tr>
-                        <th>Nom</th>
-                        <th>Description</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    {% for animal in animals %}
-                    <tr>
-                        <td>{{ animal.nom_commun }}</td>
-                        <td>{{ animal.description|slice:":20" }}{% if animal.description|length > 20 %}...{% endif %}
-                        </td>
-                        <td>
-                            <a href="{% url 'animal' animal.id %}" class="btn btn-sm btn-primary">Voir</a>
-                            {% if user.is_superuser %}
-                                <a href="{% url 'editAnimal' animal.id %}" class="btn btn-sm btn-warning">Modifier</a>
-                                <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-sm btn-danger">Supprimer</a>
-                                <a href="{% url 'newObservation' %}?animal={{ animal.id }}"
-                                    class="btn btn-sm btn-success">Ajouter Observation</a>
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>🐾 Liste des Animaux</h1>
+    {% if user.is_authenticated %}
+        <a href="{% url 'newAnimal' %}" class="btn btn-success">+ Nouvel Animal</a>
+    {% endif %}
+</div>
+<div class="card">
+    <div class="card-body p-0">
+        <table class="table table-hover table-striped mb-0 align-middle">
+            <thead class="table-dark">
+                <tr>
+                    <th style="width: 20%;">Nom Commun</th>
+                    <th style="width: 50%;">Description</th>
+                    <th style="width: 30%;" class="text-end">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for animal in animals %}
+                <tr>
+                    <td class="fw-bold">{{ animal.nom_commun }}</td>
+                    <td>{{ animal.description|truncatechars:100 }}</td>
+                    <td class="text-end">
+                        <div class="btn-group btn-group-sm">
+                            <a href="{% url 'animal' animal.id %}" class="btn btn-outline-primary">Voir</a>
+                            {% if user.is_authenticated %}
+                                <a href="{% url 'editAnimal' animal.id %}" class="btn btn-outline-secondary">Modifier</a>
+                                <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-outline-danger">Supprimer</a>
+                                <a href="{% url 'newObservation' %}?animal={{ animal.id }}" class="btn btn-outline-success">+ Obs</a>
                             {% endif %}
-
-                        </td>
-                    </tr>
-                    {% empty %}
-                    <tr>
-                        <td class="text-center">Aucun animal trouvé.</td>
-                    </tr>
-                    {% endfor %}
-                </tbody>
-            </table>
-        </div>
+                        </div>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
     </div>
 </div>
-
 {% endblock %}

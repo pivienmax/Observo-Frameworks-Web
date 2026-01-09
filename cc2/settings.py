@@ -34,6 +34,7 @@ LOGIN_URL = '/login'
 # Application definition
 
 INSTALLED_APPS = [
+    'django_bootstrap5',
     'observo.apps.ObservoConfig',
     'django.contrib.admin',
     'django.contrib.auth',

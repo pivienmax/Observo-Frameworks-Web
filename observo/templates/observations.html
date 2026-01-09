@@ -1,86 +1,30 @@
 {% extends 'base.html' %}
+{% load django_bootstrap5 %}
 
 {% block content %}
-<!DOCTYPE html>
-<html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Liste des observations</title>
-    <style>
-        table {
-            border-collapse: collapse;
-            width: 100%;
-            margin: 20px 0;
-        }
-
-        th,
-        td {
-            border: 1px solid #ddd;
-            padding: 8px;
-            text-align: left;
-        }
-
-        th {
-            background-color: #4CAF50;
-            color: white;
-        }
-
-        tr:nth-child(even) {
-            background-color: #f2f2f2;
-        }
-
-        a {
-            color: #4CAF50;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-    </style>
-</head>
-
-<body>
-    <h1>Liste des observations</h1>
-
-    <a href="{% url 'newObservation' %}" class="btn btn-sm btn-success">➕ Ajouter une observation</a>
-    <table>
-        <thead>
-            <tr>
-                <th>Nom commun</th>
-                <th>Date</th>
-                <th>Localisation</th>
-                <th>Détails</th>
-                <th>Supprimer</th>
-                <th>Modifier</th>
-            </tr>
-        </thead>
-        <tbody>
-            {% for observation in observations %}
-            <tr>
-                <td>{{ observation.animal.nom_commun }}</td>
-                <td>{{ observation.date|date:"d/m/Y" }}</td>
-                <td>{{ observation.latitude }} {{ observation.longitude }}</td>
-                <td>
-                    <a href="{% url 'afficherDetailsObservation' observation.id %}">Voir détails</a>
-                </td>
-                <td>
-                    <a href="{% url 'deleteObservation' observation.id %}" class="btn btn-danger">Supprimer</a>
-                </td>
-                <td>
-                    <a href="{% url 'editObservation' observation.id %}" class="btn btn-warning">Modifier</a>
-                </td>
-            </tr>
-            {% empty %}
-            <tr>
-                <td colspan="6">Aucune observation trouvée.</td>
-            </tr>
-            {% endfor %}
-        </tbody>
-    </table>
-</body>
-
-</html>
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>🔭 Liste des Observations</h1>
+    {% if user.is_authenticated %}
+        <a href="{% url 'newObservation' %}" class="btn btn-primary">+ Nouvelle Observation</a>
+    {% endif %}
+</div>
+<div class="row">
+    {% for observ in observations %}
+    <div class="col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span class="fw-bold">{{ observ.animal.nom_commun }}</span>
+                <small class="text-muted">{{ observ.date|date:"d/m/Y" }}</small>
+            </div>
+            <div class="card-body">
+                <p class="card-text text-truncate">{{ observ.description }}</p>
+                <div class="d-flex justify-content-between align-items-center">
+                    <span class="badge bg-info text-dark">Par {{ observ.auteur.username }}</span>
+                    <a href="{% url 'afficherDetailsObservation' observ.id %}" class="btn btn-sm btn-outline-primary">Détails</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
 {% endblock %}

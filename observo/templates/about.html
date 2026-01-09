@@ -1,14 +1,17 @@
 {% extends 'base.html' %}
+{% load django_bootstrap5 %}
 
 {% block content %}
-<!DOCTYPE html>
-<html>
-<head>
-    <title>À propos - Observo</title>
-</head>
-<body>
-    <h1>À propos d'Observo</h1>
-    <p>Cette application permet de gérer des observations d'animaux.</p>
-</body>
-</html>
+<div class="p-5 mb-4 bg-light rounded-3 shadow-sm text-center">
+    <div class="container-fluid py-5">
+        <h1 class="display-5 fw-bold">🦁 À propos d'Observo</h1>
+        <p class="col-md-8 fs-4 mx-auto">
+            Cette application permet de gérer et partager vos observations d'animaux sauvages.
+            Participez à la connaissance de la biodiversité !
+        </p>
+        <hr class="my-4">
+        <p>Projet réalisé par : Kyllian BUFFAUT, Vivien BRIOUL, Corentin FELLOUH, Zakaria DIAZ.</p>
+        <a class="btn btn-primary btn-lg" href="{% url 'animal_list' %}" role="button">Voir les animaux</a>
+    </div>
+</div>
 {% endblock %}
