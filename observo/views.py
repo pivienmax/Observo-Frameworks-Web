@@ -19,11 +19,17 @@ def is_admin(user):
 def about(request):
     return render(request, 'about.html')
 
+@sync_to_async
+def get_user_async(request):
+    return request.user
+
 #Vue asynchrone
 async def animal(request, animal_id):
     animal = await sync_to_async(Animal.objects.get)(pk=animal_id)
     image_url = None
     audio_url = None
+
+    user = await get_user_async(request)
     
     if animal.nom_savant:
 
@@ -92,10 +98,11 @@ async def animal(request, animal_id):
                         audio_url = pages[pid]['imageinfo'][0]['url']
                         break
 
-    return render(request, 'animal.html', {
+    return await sync_to_async(render)(request, 'animal.html', {
         "animal": animal, 
         "image_url": image_url,
-        "audio_url": audio_url
+        "audio_url": audio_url,
+        "user": user
     })
 
 def animal_list(request):
