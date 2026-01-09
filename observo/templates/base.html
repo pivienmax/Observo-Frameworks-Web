@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Observo</title>
+    </head>
+<body>
+    <nav style="background-color: #f0f0f0; padding: 10px; margin-bottom: 20px;">
+        <a href="{% url 'about' %}">À propos</a>
+        <a href="{% url 'animal_list' %}">Liste des Animaux</a> |
+        <a href="{% url 'afficherObservations' %}">Mes Observations</a>
+    </nav>
+    <div class="content">
+        {% block content %}
+        {% endblock %}
+    </div>
+</body>
+</html>
