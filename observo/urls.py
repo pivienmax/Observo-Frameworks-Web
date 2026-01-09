@@ -13,4 +13,5 @@ urlpatterns = [
     path("change_animal/<int:animal_id>/", views.editAnimal, name="editAnimal"),
     path("observs/<int:observation_id>/", views.afficherDetailsObservation, name="afficherDetailsObservation"),
     path("observs/", views.afficherObservations, name="afficherObservations"),
+    path("new_observ/", views.newObservation, name="newObservation"),
 ]

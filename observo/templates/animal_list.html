@@ -1,4 +1,3 @@
-
 <div>
     <div>
         <h1>Liste des animaux</h1>
@@ -17,11 +16,15 @@
                     {% for animal in animals %}
                     <tr>
                         <td>{{ animal.nom_commun }}</td>
-                        <td>{{ animal.description|slice:":20" }}{% if consultation.description|length > 20 %}...{% endif %}</td>
+                        <td>{{ animal.description|slice:":20" }}{% if animal.description|length > 20 %}...{% endif %}
+                        </td>
                         <td>
                             <a href="{% url 'animal' animal.id %}" class="btn btn-sm btn-primary">Voir</a>
                             <a href="{% url 'editAnimal' animal.id %}" class="btn btn-sm btn-warning">Modifier</a>
                             <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-sm btn-danger">Supprimer</a>
+                            <a href="{% url 'newObservation' %}?animal={{ animal.id }}"
+                                class="btn btn-sm btn-success">Ajouter Observation</a>
+
                         </td>
                     </tr>
                     {% empty %}

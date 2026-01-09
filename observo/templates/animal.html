@@ -1,9 +1,8 @@
-
 <div class="row mt-4">
     <div class="col-md-12">
         <h1>Détails de l'animal</h1>
         <hr>
-        
+
         <div class="card">
             <div class="card-header bg-primary text-white">
                 <h2>Animal : {{ animal.nom_commun }}</h2>
@@ -25,14 +24,14 @@
                 <hr>
                 <h2>Description :</h2>
                 <p>{{ animal.description }}</p>
-            <div class="card-footer">
-                <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-sm btn-danger">Supprimer</a><br>
-                <a href="{% url 'editAnimal' animal.id %}" class="btn btn-sm btn-warning">Modifier</a><br>
+                <div class="card-footer">
+                    <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-sm btn-danger">Supprimer</a><br>
+                    <a href="{% url 'editAnimal' animal.id %}" class="btn btn-sm btn-warning">Modifier</a><br>
+                    <a href="{% url 'animal_list' %}" class="btn btn-secondary">Retour à la liste</a>
+                    <a href="{% url 'newObservation' %}?animal={{ animal.id }}" class="btn btn-sm btn-success">Ajouter
+                        Observation</a>
 
-
-                <a href="{% url 'animal_list' %}" class="btn btn-secondary">Retour à la liste</a>
-                
+                </div>
             </div>
         </div>
     </div>
-</div>

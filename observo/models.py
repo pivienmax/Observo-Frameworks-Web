@@ -31,7 +31,7 @@ class Animal(models.Model):
 
 class Observ(models.Model):
     
-    date = models.DateTimeField(auto_now_add=True)
+    date = models.DateTimeField()
     latitude = models.DecimalField(max_digits=9, decimal_places=6)
     longitude = models.DecimalField(max_digits=9, decimal_places=6)
     animal = models.ForeignKey(Animal, on_delete=models.CASCADE)

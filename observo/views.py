@@ -58,3 +58,18 @@ def afficherDetailsObservation(request, observation_id):
 def afficherObservations(request):
     observations = Observ.objects.all()
     return render(request, 'observations.html', {'observations': observations})
+
+def newObservation(request):
+    if request.method == "POST":
+        form = ObservForm(request.POST)
+        if form.is_valid():
+            newObs = form.save(commit=False)
+            newObs.save()
+            return HttpResponseRedirect(f"/observs/{newObs.id}")
+    else:
+        #Si on essaye d'ajouter une observation depuis la liste des animaux on ouvre le formulaire deja rempli
+        initial_data = {}
+        if 'animal' in request.GET:
+            initial_data['animal'] = request.GET.get('animal')
+        form = ObservForm(initial=initial_data)
+    return render(request, "new_Observ.html", {"form": form, "button_label": "Ajouter"})
