@@ -21,6 +21,7 @@
 
                 <div class="card-footer">
                     <a href="{% url 'deleteObservation' observation.id %}" class="btn btn-danger">Supprimer</a><br>
+                    <a href="{% url 'editObservation' observation.id %}" class="btn btn-warning">Modifier</a><br>
                     <a href="{% url 'afficherObservations' %}" class="btn btn-secondary">Retour à la liste</a>
                 </div>
 

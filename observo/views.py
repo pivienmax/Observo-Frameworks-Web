@@ -81,3 +81,19 @@ def deleteObservation(request, observation_id):
         observation.delete()
         return HttpResponseRedirect('/observs')
     return render(request, "deleteObservation.html", {"observation": observation})
+
+
+def editObservation(request, observation_id):
+    observation = get_object_or_404(Observ, pk=observation_id)
+    if request.method == "POST":    
+        form = ObservForm(request.POST, instance=observation)
+        # Pour pas pouvoir modifier l'animal, mais juste la consultation
+        form.fields['animal'].disabled = True
+        if form.is_valid():
+            obs = form.save(commit=False)
+            obs.save()
+            return redirect("afficherObservations")
+    else:
+        form = ObservForm(instance=observation)
+        form.fields['animal'].disabled = True
+    return render(request, "new_Observ.html", {"form": form, "button_label": "Modifier"})

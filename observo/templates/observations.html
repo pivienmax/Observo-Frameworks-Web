@@ -51,6 +51,7 @@
                 <th>Localisation</th>
                 <th>Détails</th>
                 <th>Supprimer</th>
+                <th>Modifier</th>
             </tr>
         </thead>
         <tbody>
@@ -65,10 +66,13 @@
                 <td>
                     <a href="{% url 'deleteObservation' observation.id %}" class="btn btn-danger">Supprimer</a>
                 </td>
+                <td>
+                    <a href="{% url 'editObservation' observation.id %}" class="btn btn-warning">Modifier</a>
+                </td>
             </tr>
             {% empty %}
             <tr>
-                <td colspan="4">Aucune observation trouvée.</td>
+                <td colspan="6">Aucune observation trouvée.</td>
             </tr>
             {% endfor %}
         </tbody>
