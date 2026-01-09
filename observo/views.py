@@ -73,3 +73,11 @@ def newObservation(request):
             initial_data['animal'] = request.GET.get('animal')
         form = ObservForm(initial=initial_data)
     return render(request, "new_Observ.html", {"form": form, "button_label": "Ajouter"})
+
+
+def deleteObservation(request, observation_id):
+    observation = Observ.objects.get(pk=observation_id)
+    if request.method == "POST":
+        observation.delete()
+        return HttpResponseRedirect('/observs')
+    return render(request, "deleteObservation.html", {"observation": observation})

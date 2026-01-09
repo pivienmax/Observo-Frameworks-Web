@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <title>Bonnes Lectures</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <h1>Observations</h1>
+
+    <h2>Voulez-vous supprimer cette observation?</h2>
+    <ul>
+        <li>Nom : {{ observation.animal.nom_commun }}</li>
+        <li>Date : {{ observation.date }}</li>
+        <li>Latitude : {{ observation.latitude }}</li>
+        <li>Longitude : {{ observation.longitude }}</li>
+        <li>Description : {{ observation.description }}</li>
+    </ul>
+
+    <form method="post" class="form">
+        {% csrf_token %}
+        <button type="submit" value="Effacer" class="button">Confirmer la suppression</button>
+    </form>
+    <p> <a href="{% url 'afficherObservations' %}">Retour</a></p>
+
+</body>
+
+</html>

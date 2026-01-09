@@ -50,6 +50,7 @@
                 <th>Date</th>
                 <th>Localisation</th>
                 <th>Détails</th>
+                <th>Supprimer</th>
             </tr>
         </thead>
         <tbody>
@@ -60,6 +61,9 @@
                 <td>{{ observation.latitude }} {{ observation.longitude }}</td>
                 <td>
                     <a href="{% url 'afficherDetailsObservation' observation.id %}">Voir détails</a>
+                </td>
+                <td>
+                    <a href="{% url 'deleteObservation' observation.id %}" class="btn btn-danger">Supprimer</a>
                 </td>
             </tr>
             {% empty %}

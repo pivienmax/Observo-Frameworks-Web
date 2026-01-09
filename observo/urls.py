@@ -14,4 +14,5 @@ urlpatterns = [
     path("observs/<int:observation_id>/", views.afficherDetailsObservation, name="afficherDetailsObservation"),
     path("observs/", views.afficherObservations, name="afficherObservations"),
     path("new_observ/", views.newObservation, name="newObservation"),
+    path("delete_observ/<int:observation_id>/", views.deleteObservation, name="deleteObservation"),
 ]
