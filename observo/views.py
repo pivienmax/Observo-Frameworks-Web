@@ -1,10 +1,14 @@
 from django.shortcuts import render
+from asgiref.sync import sync_to_async
 from observo.models import *
 from observo.forms import *
 from django.http import HttpResponseRedirect, HttpResponseForbidden
 from django.shortcuts import render, get_object_or_404, redirect
 from django.contrib.auth import login
 from django.contrib.auth.decorators import login_required, user_passes_test   
+from django.http import JsonResponse
+import asyncio
+import httpx
 
 def is_admin(user):
     return user.is_superuser
@@ -12,9 +16,84 @@ def is_admin(user):
 def about(request):
     return render(request, 'about.html')
 
-def animal(request, animal_id):
-    animal = Animal.objects.get(pk=animal_id)
-    return render(request, 'animal.html', {"animal": animal})
+#Vue asynchrone
+async def animal(request, animal_id):
+    animal = await sync_to_async(Animal.objects.get)(pk=animal_id)
+    image_url = None
+    audio_url = None
+    
+    if animal.nom_savant:
+
+        nom_formatte = animal.nom_savant.replace(" ", "_")
+        api_url = f"https://fr.wikipedia.org/api/rest_v1/page/summary/{nom_formatte}"
+        #Pour pas que wikipedia bloque notre requete
+        headers = {
+            "User-Agent": "ObservoApp/1.0 (mon.email@exemple.com)" 
+        }
+    
+        nom_formatte = animal.nom_savant.replace(" ", "_")
+        async with httpx.AsyncClient() as client:
+            # Fetch Image
+            response = await client.get(
+                f"https://fr.wikipedia.org/api/rest_v1/page/summary/{nom_formatte}",
+                headers=headers,
+                follow_redirects=True,
+                timeout=10
+                )
+            if response.status_code == 200:
+                data = response.json()
+                if 'originalimage' in data:
+                    image_url = data['originalimage']['source']
+                elif 'thumbnail' in data:
+                    image_url = data['thumbnail']['source']
+                
+            #Fetch du son avec l'api Wikimedia Commons
+            commons_api = "https://commons.wikimedia.org/w/api.php"
+            
+            search_params = {
+                "action": "query",
+                "list": "search",
+                "srsearch": f"{animal.nom_savant} filetype:audio",
+                "srnamespace": "6",
+                "format": "json",
+                "srlimit": 1 
+            }
+                
+            resp_search = await client.get(commons_api, params=search_params, headers=headers)
+            search_data = resp_search.json()
+            print(f"Commons Search Result: {search_data}")
+                    
+            file_title = None
+            if search_data.get('query', {}).get('search'):
+                for result in search_data['query']['search']:
+                    title = result['title'].lower()
+                    if title.endswith(('.ogg', '.mp3', '.wav', '.flac')):
+                        file_title = result['title']
+                        break
+            
+            if file_title:
+                        
+                url_params = {
+                    "action": "query",  
+                    "titles": file_title,
+                    "prop": "imageinfo",
+                    "iiprop": "url",
+                    "format": "json"
+                }
+                resp_url = await client.get(commons_api, params=url_params, headers=headers)
+                url_data = resp_url.json()
+                            
+                pages = url_data.get('query', {}).get('pages', {})
+                for pid in pages:
+                    if 'imageinfo' in pages[pid]:
+                        audio_url = pages[pid]['imageinfo'][0]['url']
+                        break
+
+    return render(request, 'animal.html', {
+        "animal": animal, 
+        "image_url": image_url,
+        "audio_url": audio_url
+    })
 
 def animal_list(request):
     animals = Animal.objects.all()

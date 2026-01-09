@@ -17,25 +17,48 @@
                             <li class="list-group-item"><strong>Embranchement:</strong> {{ animal.embranchement }}</li>
                             <li class="list-group-item"><strong>Classe:</strong> {{ animal.classe }}</li>
                             <li class="list-group-item"><strong>Ordre:</strong> {{ animal.ordre }}</li>
+                            {% if image_url %}
+                            <img src="{{ image_url }}" alt="{{ animal.nom_savant }}" style="max-height: 300px;">
+                            {% endif %}
+
+                            {% if audio_url %}
+                            <div class="alert alert-info mt-3">
+                                <h5>🎧 Écouter le cri ({{ animal.nom_commun }})</h5>
+                                <audio controls class="w-100">
+                                    <source src="{{ audio_url }}" type="audio/mpeg">
+                                    <source src="{{ audio_url }}" type="audio/ogg">
+                                    Votre navigateur ne supporte pas l'élément audio.
+                                </audio>
+                                <small class="text-muted">Source : Wikimedia Commons</small>
+                            </div>
+                            {% endif %}
                         </ul>
                     </div>
                     <div class="col-md-6">
-                        <ul class="list-group list-group-flush">
-                            <li class="list-group-item"><strong>Famille:</strong> {{ animal.famille }}</li>
-                            <li class="list-group-item"><strong>Genre:</strong> {{ animal.genre }}</li>
-                        </ul>
+                        <p><strong>Statut de conservation :</strong> {{ animal.statut_conservation }}</p>
                     </div>
                 </div>
-                <div class="alert alert-secondary">
-                    <h5>Description</h5>
-                    <p class="mb-0">{{ animal.description|linebreaksbr }}</p>
+                <hr>
+                <h2>Description :</h2>
+                <p>{{ animal.description }}</p>
+                <div class="card-footer">
+                    {% if user.is_superuser %}
+                    <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-sm btn-danger">Supprimer</a><br>
+                    <a href="{% url 'editAnimal' animal.id %}" class="btn btn-sm btn-warning">Modifier</a><br>
+                    {% endif %}
+                    <a href="{% url 'animal_list' %}" class="btn btn-secondary">Retour à la liste</a>
+                    {% if user.is_authenticated %}
+                    <a href="{% url 'newObservation' %}?animal={{ animal.id }}" class="btn btn-sm btn-success">Ajouter
+                        Observation</a>
+                    {% endif %}
+
                 </div>
             </div>
             <div class="card-footer bg-white text-end">
                 <a href="{% url 'animal_list' %}" class="btn btn-secondary">Retour</a>
                 {% if user.is_authenticated %}
-                    <a href="{% url 'editAnimal' animal.id %}" class="btn btn-warning">Modifier</a>
-                    <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-danger">Supprimer</a>
+                <a href="{% url 'editAnimal' animal.id %}" class="btn btn-warning">Modifier</a>
+                <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-danger">Supprimer</a>
                 {% endif %}
             </div>
         </div>
