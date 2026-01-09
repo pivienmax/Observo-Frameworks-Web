@@ -73,12 +73,22 @@ async def animal(request, animal_id):
             print(f"Commons Search Result: {search_data}")
                     
             file_title = None
+        
             if search_data.get('query', {}).get('search'):
                 for result in search_data['query']['search']:
                     title = result['title'].lower()
                     if title.endswith(('.ogg', '.mp3', '.wav', '.flac')):
                         file_title = result['title']
                         break
+
+            filtrer = ["pronunciation", "prononciation", "spoken", "fr-", "en-", "de-", "nl-", "wiki", "article"]
+
+            for res in search_data['query']['search']:
+                titre = res['title'].lower()
+                if any(mot in titre for mot in filtrer):
+                    continue
+                file_title = res['title']
+                break
             
             if file_title:
                         
