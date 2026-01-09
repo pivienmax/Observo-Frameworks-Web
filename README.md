@@ -106,4 +106,18 @@ Toutes (option par défaut)
     3. Les medias sont affichés dans une fenetre modale.
 
     Le tout est géré par les vues asynchron.
+
+## Fonctionalité 3 : Ajout d'une barre de recherche et d'un filtre pour la liste d'animaux
+
+ ## Description :
+  
+    Cette extension ajoute un système de recherche et de filtrage pour la liste d'animaux, permettant aux utilisateurs de rechercher efficacement les animaux voulus.
+
+  ## Filtre :
+    Le filtre se fait sur les familles, on choisit la famille dans un menu déroulant
+  
+  ## Recherche :
+    L'uitlisateur peut ecrire le nom d'un animal dans la recherche et validé, il y a aussi un système d'autocomplétion lorsqu'on écrit le nom
+
+  
   
