@@ -10,7 +10,7 @@
             <div class="card-body">
                 <div class="row">
                     <div class="col-md-6">
-                        <p><strong>Date et heure :</strong> {{ observation.date }}</p>
+                        <p><strong>Date et heure :</strong> {{ observation.date|date:"d F Y" }}</p>
                         <p><strong>Latitude :</strong> {{ observation.latitude }}</p>
                         <p><strong>Longitude :</strong> {{ observation.longitude }}</p>
                     </div>

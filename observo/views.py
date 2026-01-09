@@ -53,3 +53,8 @@ def deleteAnimal(request, animal_id):
 def afficherDetailsObservation(request, observation_id):
     observation = Observ.objects.get(pk=observation_id)
     return render(request, 'detailsObserv.html', {"observation": observation})
+
+
+def afficherObservations(request):
+    observations = Observ.objects.all()
+    return render(request, 'observations.html', {'observations': observations})
