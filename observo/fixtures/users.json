@@ -1,0 +1,20 @@
+[
+{
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$cZcHipPLl980VtgNIjMiCe$I2y8cxKNZngE3YhnaPnN6ocWHvZyAPMkWU1CA5g2qUQ=",
+        "last_login": null,
+        "is_superuser": true,
+        "username": "admin",
+        "first_name": "",
+        "last_name": "",
+        "email": "admin@test.fr",
+        "is_staff": true,
+        "is_active": true,
+        "date_joined": "2026-01-09T11:16:12.956Z",
+        "groups": [],
+        "user_permissions": []
+    }
+}
+]

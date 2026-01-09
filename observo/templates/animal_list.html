@@ -6,7 +6,9 @@
     <div>
         <h1>Liste des animaux</h1>
         <hr>
-        <a href="{% url 'newAnimal' %}" class="btn btn-success mb-3">➕ Ajouter un Animal</a>
+        {% if user.is_superuser %}
+            <a href="{% url 'newAnimal' %}" class="btn btn-success mb-3">➕ Ajouter un Animal</a>
+        {% endif %}
 
         <div class="table-responsive">
             <table class="table table-striped table-hover">
@@ -24,10 +26,12 @@
                         </td>
                         <td>
                             <a href="{% url 'animal' animal.id %}" class="btn btn-sm btn-primary">Voir</a>
-                            <a href="{% url 'editAnimal' animal.id %}" class="btn btn-sm btn-warning">Modifier</a>
-                            <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-sm btn-danger">Supprimer</a>
-                            <a href="{% url 'newObservation' %}?animal={{ animal.id }}"
-                                class="btn btn-sm btn-success">Ajouter Observation</a>
+                            {% if user.is_superuser %}
+                                <a href="{% url 'editAnimal' animal.id %}" class="btn btn-sm btn-warning">Modifier</a>
+                                <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-sm btn-danger">Supprimer</a>
+                                <a href="{% url 'newObservation' %}?animal={{ animal.id }}"
+                                    class="btn btn-sm btn-success">Ajouter Observation</a>
+                            {% endif %}
 
                         </td>
                     </tr>

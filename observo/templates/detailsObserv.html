@@ -16,6 +16,9 @@
                         <p><strong>Date et heure :</strong> {{ observation.date|date:"d F Y" }}</p>
                         <p><strong>Latitude :</strong> {{ observation.latitude }}</p>
                         <p><strong>Longitude :</strong> {{ observation.longitude }}</p>
+                        {% if user.is_superuser %}
+                            <p><strong>Auteur :</strong> {{ observation.auteur}}</p>
+                        {% endif %}
                     </div>
                 </div>
                 <hr>
@@ -23,8 +26,8 @@
                 <p>{{ observation.description }}</p>
 
                 <div class="card-footer">
-                    <a href="{% url 'deleteObservation' observation.id %}" class="btn btn-danger">Supprimer</a><br>
-                    <a href="{% url 'editObservation' observation.id %}" class="btn btn-warning">Modifier</a><br>
+                    <a href="{% url 'editObservation' observation.id %}" class="btn btn-warning">Modifier</a>
+                    <a href="{% url 'deleteObservation' observation.id %}" class="btn btn-danger">Supprimer</a>
                     <a href="{% url 'afficherObservations' %}" class="btn btn-secondary">Retour à la liste</a>
                 </div>
 

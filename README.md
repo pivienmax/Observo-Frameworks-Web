@@ -33,3 +33,10 @@ Dans le modele Animal :
 Le champ sous_ordre a été défini avec blank=True, null=True car dans la classification MSW, 
 certains ordres ne sont pas divisés en sous-ordres. 
 Il faut donc mettre ce champ en facultatif pour pas bloquer l'insertion
+
+Question 20 : 
+Pour cette question j'ai rajouté une fixture pour créer un admin par défautpour que la fixture observation fonctionne toujours (auteur = admin) :
+**Login :** admin
+**Mot de passe :** admin
+
+Bien que le sujet stipule qu'un utilisateur ne doit voir que ses propres observations, nous avons fait le choix de conception d'autoriser les **Administrateurs** à visualiser l'ensemble des observations de la base de données dans la liste, afin de leur permettre d'assurer un rôle de modération.

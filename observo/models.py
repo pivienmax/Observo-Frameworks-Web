@@ -1,4 +1,5 @@
 from django.db import models
+from django.contrib.auth.models import User
 
 class Animal(models.Model):
     IUCN_STATUS = [
@@ -36,6 +37,7 @@ class Observ(models.Model):
     longitude = models.DecimalField(max_digits=9, decimal_places=6)
     animal = models.ForeignKey(Animal, on_delete=models.CASCADE)
     description = models.TextField()
+    auteur = models.ForeignKey(User, on_delete=models.CASCADE)
 
     def __str__(self):
         return self.animal.nom_commun

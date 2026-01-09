@@ -12,6 +12,7 @@ class AnimalForm(ModelForm):
 class ObservForm(ModelForm):
     class Meta:
         model = Observ
+        exclude = ['auteur']
         fields = ["animal", "date", "latitude", "longitude", "description"]
 
         # pour que l'utilisateur puisse mettre la date et l'heure sans devoir savoir exactement le format

@@ -7,9 +7,9 @@
 <body>
     <nav style="background-color: #f0f0f0; padding: 10px; margin-bottom: 20px;">
         <a href="{% url 'about' %}">À propos</a> |
-        <a href="{% url 'animal_list' %}">Liste des Animaux</a> |
-        <a href="{% url 'afficherObservations' %}">Mes Observations</a>
+        <a href="{% url 'animal_list' %}">Liste des Animaux</a>
         {% if user.is_authenticated %}
+            | <a href="{% url 'afficherObservations' %}">Mes Observations</a>
             <span style="float: right;">
                 Bonjour, <strong>{{ user.username }}</strong> 
                 {% if user.is_superuser %} (Admin) {% endif %}

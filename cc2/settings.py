@@ -28,6 +28,7 @@ DEBUG = True
 ALLOWED_HOSTS = []
 
 LOGIN_REDIRECT_URL = '/about'
+LOGIN_URL = '/login'
 
 
 # Application definition

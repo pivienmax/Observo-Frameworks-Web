@@ -3,6 +3,7 @@
         "model": "observo.observ",
         "pk": 1,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-03-12T06:45:00Z",
             "latitude": "45.764043",
@@ -14,6 +15,7 @@
         "model": "observo.observ",
         "pk": 2,
         "fields": {
+            "auteur": 1,
             "animal": 9,
             "date": "2024-04-05T14:15:00Z",
             "latitude": "48.856600",
@@ -25,6 +27,7 @@
         "model": "observo.observ",
         "pk": 3,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-04-10T22:00:00Z",
             "latitude": "45.188500",
@@ -36,6 +39,7 @@
         "model": "observo.observ",
         "pk": 4,
         "fields": {
+            "auteur": 1,
             "animal": 6,
             "date": "2024-05-01T10:30:00Z",
             "latitude": "42.956600",
@@ -47,6 +51,7 @@
         "model": "observo.observ",
         "pk": 5,
         "fields": {
+            "auteur": 1,
             "animal": 2,
             "date": "2024-05-15T03:45:00Z",
             "latitude": "44.200000",
@@ -58,6 +63,7 @@
         "model": "observo.observ",
         "pk": 6,
         "fields": {
+            "auteur": 1,
             "animal": 9,
             "date": "2024-05-20T13:00:00Z",
             "latitude": "47.218400",
@@ -69,6 +75,7 @@
         "model": "observo.observ",
         "pk": 7,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-06-02T19:30:00Z",
             "latitude": "49.443200",
@@ -80,6 +87,7 @@
         "model": "observo.observ",
         "pk": 8,
         "fields": {
+            "auteur": 1,
             "animal": 6,
             "date": "2024-06-10T11:45:00Z",
             "latitude": "45.923400",
@@ -91,6 +99,7 @@
         "model": "observo.observ",
         "pk": 9,
         "fields": {
+            "auteur": 1,
             "animal": 10,
             "date": "2024-06-25T16:20:00Z",
             "latitude": "16.250000",
@@ -102,6 +111,7 @@
         "model": "observo.observ",
         "pk": 10,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-07-01T06:00:00Z",
             "latitude": "50.629200",
@@ -113,6 +123,7 @@
         "model": "observo.observ",
         "pk": 11,
         "fields": {
+            "auteur": 1,
             "animal": 9,
             "date": "2024-07-05T12:10:00Z",
             "latitude": "43.296500",
@@ -124,6 +135,7 @@
         "model": "observo.observ",
         "pk": 12,
         "fields": {
+            "auteur": 1,
             "animal": 2,
             "date": "2024-07-12T23:50:00Z",
             "latitude": "45.000000",
@@ -135,6 +147,7 @@
         "model": "observo.observ",
         "pk": 13,
         "fields": {
+            "auteur": 1,
             "animal": 7,
             "date": "2024-07-15T15:30:00Z",
             "latitude": "4.600000",
@@ -146,6 +159,7 @@
         "model": "observo.observ",
         "pk": 14,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-07-20T21:15:00Z",
             "latitude": "48.117300",
@@ -157,6 +171,7 @@
         "model": "observo.observ",
         "pk": 15,
         "fields": {
+            "auteur": 1,
             "animal": 3,
             "date": "2024-07-22T10:00:00Z",
             "latitude": "47.247000",
@@ -168,6 +183,7 @@
         "model": "observo.observ",
         "pk": 16,
         "fields": {
+            "auteur": 1,
             "animal": 6,
             "date": "2024-07-28T09:45:00Z",
             "latitude": "44.500000",
@@ -179,6 +195,7 @@
         "model": "observo.observ",
         "pk": 17,
         "fields": {
+            "auteur": 1,
             "animal": 9,
             "date": "2024-08-01T14:20:00Z",
             "latitude": "46.160300",
@@ -190,6 +207,7 @@
         "model": "observo.observ",
         "pk": 18,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-08-05T07:10:00Z",
             "latitude": "47.400000",
@@ -201,6 +219,7 @@
         "model": "observo.observ",
         "pk": 19,
         "fields": {
+            "auteur": 1,
             "animal": 5,
             "date": "2024-08-10T11:00:00Z",
             "latitude": "-33.924900",
@@ -212,6 +231,7 @@
         "model": "observo.observ",
         "pk": 20,
         "fields": {
+            "auteur": 1,
             "animal": 2,
             "date": "2024-08-12T08:20:00Z",
             "latitude": "44.600000",
@@ -223,6 +243,7 @@
         "model": "observo.observ",
         "pk": 21,
         "fields": {
+            "auteur": 1,
             "animal": 4,
             "date": "2024-08-15T16:40:00Z",
             "latitude": "51.507400",
@@ -234,6 +255,7 @@
         "model": "observo.observ",
         "pk": 22,
         "fields": {
+            "auteur": 1,
             "animal": 9,
             "date": "2024-08-18T13:00:00Z",
             "latitude": "43.604700",
@@ -245,6 +267,7 @@
         "model": "observo.observ",
         "pk": 23,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-08-20T20:30:00Z",
             "latitude": "48.573400",
@@ -256,6 +279,7 @@
         "model": "observo.observ",
         "pk": 24,
         "fields": {
+            "auteur": 1,
             "animal": 8,
             "date": "2024-08-25T10:00:00Z",
             "latitude": "-33.868800",
@@ -267,6 +291,7 @@
         "model": "observo.observ",
         "pk": 25,
         "fields": {
+            "auteur": 1,
             "animal": 6,
             "date": "2024-09-01T15:15:00Z",
             "latitude": "45.050000",
@@ -278,6 +303,7 @@
         "model": "observo.observ",
         "pk": 26,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-09-05T06:50:00Z",
             "latitude": "49.119300",
@@ -289,6 +315,7 @@
         "model": "observo.observ",
         "pk": 27,
         "fields": {
+            "auteur": 1,
             "animal": 10,
             "date": "2024-09-10T23:45:00Z",
             "latitude": "5.000000",
@@ -300,6 +327,7 @@
         "model": "observo.observ",
         "pk": 28,
         "fields": {
+            "auteur": 1,
             "animal": 9,
             "date": "2024-09-12T12:00:00Z",
             "latitude": "47.902900",
@@ -311,6 +339,7 @@
         "model": "observo.observ",
         "pk": 29,
         "fields": {
+            "auteur": 1,
             "animal": 2,
             "date": "2024-09-20T02:00:00Z",
             "latitude": "44.100000",
@@ -322,6 +351,7 @@
         "model": "observo.observ",
         "pk": 30,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-10-01T18:30:00Z",
             "latitude": "48.000000",
@@ -333,6 +363,7 @@
         "model": "observo.observ",
         "pk": 31,
         "fields": {
+            "auteur": 1,
             "animal": 6,
             "date": "2024-10-05T14:00:00Z",
             "latitude": "42.500000",
@@ -344,6 +375,7 @@
         "model": "observo.observ",
         "pk": 32,
         "fields": {
+            "auteur": 1,
             "animal": 9,
             "date": "2024-10-10T11:20:00Z",
             "latitude": "43.710200",
@@ -355,6 +387,7 @@
         "model": "observo.observ",
         "pk": 33,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-10-15T08:15:00Z",
             "latitude": "44.837800",
@@ -366,6 +399,7 @@
         "model": "observo.observ",
         "pk": 34,
         "fields": {
+            "auteur": 1,
             "animal": 5,
             "date": "2024-10-20T10:00:00Z",
             "latitude": "-34.000000",
@@ -377,6 +411,7 @@
         "model": "observo.observ",
         "pk": 35,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-11-01T21:45:00Z",
             "latitude": "50.600000",
@@ -388,6 +423,7 @@
         "model": "observo.observ",
         "pk": 36,
         "fields": {
+            "auteur": 1,
             "animal": 2,
             "date": "2024-11-05T01:30:00Z",
             "latitude": "45.200000",
@@ -399,6 +435,7 @@
         "model": "observo.observ",
         "pk": 37,
         "fields": {
+            "auteur": 1,
             "animal": 9,
             "date": "2024-11-10T13:45:00Z",
             "latitude": "43.500000",
@@ -410,6 +447,7 @@
         "model": "observo.observ",
         "pk": 38,
         "fields": {
+            "auteur": 1,
             "animal": 6,
             "date": "2024-11-15T12:30:00Z",
             "latitude": "44.000000",
@@ -421,6 +459,7 @@
         "model": "observo.observ",
         "pk": 39,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-11-20T17:00:00Z",
             "latitude": "48.200000",
@@ -432,6 +471,7 @@
         "model": "observo.observ",
         "pk": 40,
         "fields": {
+            "auteur": 1,
             "animal": 3,
             "date": "2024-12-01T14:15:00Z",
             "latitude": "47.247000",
@@ -443,6 +483,7 @@
         "model": "observo.observ",
         "pk": 41,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2024-12-05T08:00:00Z",
             "latitude": "49.000000",
@@ -454,6 +495,7 @@
         "model": "observo.observ",
         "pk": 42,
         "fields": {
+            "auteur": 1,
             "animal": 9,
             "date": "2025-01-02T12:00:00Z",
             "latitude": "-21.115100",
@@ -465,6 +507,7 @@
         "model": "observo.observ",
         "pk": 43,
         "fields": {
+            "auteur": 1,
             "animal": 4,
             "date": "2025-01-15T15:30:00Z",
             "latitude": "-0.900000",
@@ -476,6 +519,7 @@
         "model": "observo.observ",
         "pk": 44,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2025-02-01T19:00:00Z",
             "latitude": "45.750000",
@@ -487,6 +531,7 @@
         "model": "observo.observ",
         "pk": 45,
         "fields": {
+            "auteur": 1,
             "animal": 6,
             "date": "2025-02-10T11:00:00Z",
             "latitude": "45.500000",
@@ -498,6 +543,7 @@
         "model": "observo.observ",
         "pk": 46,
         "fields": {
+            "auteur": 1,
             "animal": 2,
             "date": "2025-02-20T03:00:00Z",
             "latitude": "44.300000",
@@ -509,6 +555,7 @@
         "model": "observo.observ",
         "pk": 47,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2025-03-01T07:30:00Z",
             "latitude": "48.110000",
@@ -520,6 +567,7 @@
         "model": "observo.observ",
         "pk": 48,
         "fields": {
+            "auteur": 1,
             "animal": 9,
             "date": "2025-03-10T13:15:00Z",
             "latitude": "43.600000",
@@ -531,6 +579,7 @@
         "model": "observo.observ",
         "pk": 49,
         "fields": {
+            "auteur": 1,
             "animal": 5,
             "date": "2025-03-15T09:00:00Z",
             "latitude": "-34.500000",
@@ -542,6 +591,7 @@
         "model": "observo.observ",
         "pk": 50,
         "fields": {
+            "auteur": 1,
             "animal": 1,
             "date": "2025-03-20T18:45:00Z",
             "latitude": "45.700000",
