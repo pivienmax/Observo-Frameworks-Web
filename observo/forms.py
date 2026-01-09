@@ -1,5 +1,8 @@
-from django.forms import ModelForm, DateTimeInput
+from django.forms import ModelForm, DateTimeInput, BooleanField
 from observo.models import *
+from django.contrib.auth.forms import UserCreationForm
+from django.contrib.auth.models import User
+
 
 class AnimalForm(ModelForm):
     class Meta:
@@ -15,3 +18,22 @@ class ObservForm(ModelForm):
         widgets = {
             'date': DateTimeInput(attrs={'type': 'datetime-local'}),
         }
+
+class SignUpForm(UserCreationForm):
+    est_admin = BooleanField(
+        required=False, 
+        label="Je suis administrateur"
+    )
+
+    class Meta:
+        model = User
+        fields = ['username']
+
+    def save(self, commit=True):
+        user = super().save(commit=False)
+        if self.cleaned_data['est_admin']:
+            user.is_staff = True
+            user.is_superuser = True
+        if commit:
+            user.save()
+        return user

@@ -3,6 +3,7 @@ from observo.models import *
 from observo.forms import *
 from django.http import HttpResponseRedirect
 from django.shortcuts import render, get_object_or_404, redirect
+from django.contrib.auth import login   
 
 
 
@@ -97,3 +98,14 @@ def editObservation(request, observation_id):
         form = ObservForm(instance=observation)
         form.fields['animal'].disabled = True
     return render(request, "new_Observ.html", {"form": form, "button_label": "Modifier"})
+
+def signup(request):
+    if request.method == 'POST':
+        form = SignUpForm(request.POST)
+        if form.is_valid():
+            user = form.save()
+            login(request, user)
+            return redirect('animal_list')
+    else:
+        form = SignUpForm()
+    return render(request, 'signup.html', {'form': form})
