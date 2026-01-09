@@ -1,0 +1,24 @@
+<div class="row mt-4">
+    <div class="col-md-12">
+        <h1>Détails de l'observation</h1>
+        <hr>
+
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h2>Animal concerné: {{ observation.animal.nom_commun}}</h2>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p><strong>Date et heure :</strong> {{ observation.date }}</p>
+                        <p><strong>Latitude :</strong> {{ observation.latitude }}</p>
+                        <p><strong>Longitude :</strong> {{ observation.longitude }}</p>
+                    </div>
+                </div>
+                <hr>
+                <h2>Description :</h2>
+                <p>{{ observation.description }}</p>
+
+            </div>
+        </div>
+    </div>

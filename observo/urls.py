@@ -10,5 +10,6 @@ urlpatterns = [
     path("animals/", views.animal_list, name="animal_list"),
     path("new_animal/", views.newAnimal, name="newAnimal"),
     path("delete_animal/<int:animal_id>/", views.deleteAnimal, name="deleteAnimal"),
-    path("change_animal/<int:animal_id>/", views.editAnimal, name="editAnimal")
+    path("change_animal/<int:animal_id>/", views.editAnimal, name="editAnimal"),
+    path("observs/<int:observation_id>/", views.afficherDetailsObservation, name="afficherDetailsObservation"),
 ]

@@ -31,7 +31,7 @@ def newAnimal(request):
 
 def editAnimal(request, animal_id):
     animal = get_object_or_404(Animal, pk=animal_id)
-    if request.method == "POST":
+    if request.method == "POST":    
         form = AnimalForm(request.POST, instance=animal)
         if form.is_valid():
             ani = form.save(commit=False)
@@ -49,3 +49,7 @@ def deleteAnimal(request, animal_id):
         return HttpResponseRedirect('/animals')
     return render(request, "deleteAnimal.html", {"animal": animal})
 
+
+def afficherDetailsObservation(request, observation_id):
+    observation = Observ.objects.get(pk=observation_id)
+    return render(request, 'detailsObserv.html', {"observation": observation})

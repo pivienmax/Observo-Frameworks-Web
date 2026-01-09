@@ -1,6 +1,6 @@
 [
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 1,
         "fields": {
             "animal": 1,
@@ -11,7 +11,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 2,
         "fields": {
             "animal": 9,
@@ -22,7 +22,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 3,
         "fields": {
             "animal": 1,
@@ -33,7 +33,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 4,
         "fields": {
             "animal": 6,
@@ -44,7 +44,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 5,
         "fields": {
             "animal": 2,
@@ -55,7 +55,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 6,
         "fields": {
             "animal": 9,
@@ -66,7 +66,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 7,
         "fields": {
             "animal": 1,
@@ -77,7 +77,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 8,
         "fields": {
             "animal": 6,
@@ -88,7 +88,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 9,
         "fields": {
             "animal": 10,
@@ -99,7 +99,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 10,
         "fields": {
             "animal": 1,
@@ -110,7 +110,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 11,
         "fields": {
             "animal": 9,
@@ -121,7 +121,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 12,
         "fields": {
             "animal": 2,
@@ -132,7 +132,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 13,
         "fields": {
             "animal": 7,
@@ -143,7 +143,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 14,
         "fields": {
             "animal": 1,
@@ -154,7 +154,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 15,
         "fields": {
             "animal": 3,
@@ -165,7 +165,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 16,
         "fields": {
             "animal": 6,
@@ -176,7 +176,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 17,
         "fields": {
             "animal": 9,
@@ -187,7 +187,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 18,
         "fields": {
             "animal": 1,
@@ -198,7 +198,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 19,
         "fields": {
             "animal": 5,
@@ -209,7 +209,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 20,
         "fields": {
             "animal": 2,
@@ -220,7 +220,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 21,
         "fields": {
             "animal": 4,
@@ -231,7 +231,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 22,
         "fields": {
             "animal": 9,
@@ -242,7 +242,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 23,
         "fields": {
             "animal": 1,
@@ -253,7 +253,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 24,
         "fields": {
             "animal": 8,
@@ -264,7 +264,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 25,
         "fields": {
             "animal": 6,
@@ -275,7 +275,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 26,
         "fields": {
             "animal": 1,
@@ -286,7 +286,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 27,
         "fields": {
             "animal": 10,
@@ -297,7 +297,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 28,
         "fields": {
             "animal": 9,
@@ -308,7 +308,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 29,
         "fields": {
             "animal": 2,
@@ -319,7 +319,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 30,
         "fields": {
             "animal": 1,
@@ -330,7 +330,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 31,
         "fields": {
             "animal": 6,
@@ -341,7 +341,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 32,
         "fields": {
             "animal": 9,
@@ -352,7 +352,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 33,
         "fields": {
             "animal": 1,
@@ -363,7 +363,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 34,
         "fields": {
             "animal": 5,
@@ -374,7 +374,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 35,
         "fields": {
             "animal": 1,
@@ -385,7 +385,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 36,
         "fields": {
             "animal": 2,
@@ -396,7 +396,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 37,
         "fields": {
             "animal": 9,
@@ -407,7 +407,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 38,
         "fields": {
             "animal": 6,
@@ -418,7 +418,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 39,
         "fields": {
             "animal": 1,
@@ -429,7 +429,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 40,
         "fields": {
             "animal": 3,
@@ -440,7 +440,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 41,
         "fields": {
             "animal": 1,
@@ -451,7 +451,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 42,
         "fields": {
             "animal": 9,
@@ -462,7 +462,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 43,
         "fields": {
             "animal": 4,
@@ -473,7 +473,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 44,
         "fields": {
             "animal": 1,
@@ -484,7 +484,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 45,
         "fields": {
             "animal": 6,
@@ -495,7 +495,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 46,
         "fields": {
             "animal": 2,
@@ -506,7 +506,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 47,
         "fields": {
             "animal": 1,
@@ -517,7 +517,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 48,
         "fields": {
             "animal": 9,
@@ -528,7 +528,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 49,
         "fields": {
             "animal": 5,
@@ -539,7 +539,7 @@
         }
     },
     {
-        "model": "observo.observation",
+        "model": "observo.observ",
         "pk": 50,
         "fields": {
             "animal": 1,
