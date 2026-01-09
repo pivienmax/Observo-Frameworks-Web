@@ -106,8 +106,23 @@ async def animal(request, animal_id):
     })
 
 def animal_list(request):
-    animals = Animal.objects.all()
-    return render(request, 'animal_list.html', {'animals': animals})
+    base_queryset = Animal.objects.all().order_by('nom_commun')
+    query = request.GET.get('q')
+    famille_filter = request.GET.get('famille')
+    if famille_filter:
+        base_queryset = base_queryset.filter(famille=famille_filter)
+    all_names = base_queryset.values_list('nom_commun', flat=True).distinct()
+    animals = base_queryset
+    if query:
+        animals = animals.filter(nom_commun__icontains=query)
+    familles = Animal.objects.values_list('famille', flat=True).distinct().order_by('famille')
+    return render(request, 'animal_list.html', {
+        'animals': animals,
+        'query': query,
+        'all_names': all_names,
+        'familles': familles,         
+        'selected_famille': famille_filter
+    })
 
 @user_passes_test(is_admin)
 def newAnimal(request):
