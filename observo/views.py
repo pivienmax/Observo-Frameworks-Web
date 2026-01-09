@@ -9,6 +9,9 @@ from django.contrib.auth.decorators import login_required, user_passes_test
 from django.http import JsonResponse
 import asyncio
 import httpx
+from django.contrib.auth.models import User
+from django.utils import timezone
+from datetime import timedelta
 
 def is_admin(user):
     return user.is_superuser
@@ -145,7 +148,43 @@ def afficherObservations(request):
         observations = Observ.objects.all()
     else:
         observations = Observ.objects.filter(auteur=request.user)
-    return render(request, 'observations.html', {'observations': observations})
+    
+    # filtre par animal
+    animal_id = request.GET.get('animal')
+    if animal_id:
+        observations = observations.filter(animal_id=animal_id)
+    
+    # Filtre par auteur (que pour les admin)
+    if request.user.is_superuser:
+        auteur_id = request.GET.get('auteur')
+        if auteur_id:
+            observations = observations.filter(auteur_id=auteur_id)
+    
+    # filtre par periode
+    periode = request.GET.get('periode')
+    if periode:
+        date_limite = timezone.now() - timedelta(days=int(periode))
+        observations = observations.filter(date__gte=date_limite)
+    
+    # Tri par date
+    tri_date = request.GET.get('tri_date', '-date')
+    observations = observations.order_by(tri_date)
+    
+    animals = Animal.objects.all().order_by('nom_commun')
+    
+    # Liste des auteurs
+    if request.user.is_superuser:
+        auteurs = User.objects.filter(observ__isnull=False).distinct().order_by('username')
+    else:
+        auteurs = None
+    
+    context = {
+        'observations': observations,
+        'animals': animals,
+        'auteurs': auteurs,
+    }
+    
+    return render(request, 'observations.html', context)
 
 @login_required
 def newObservation(request):

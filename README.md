@@ -40,3 +40,51 @@ Pour cette question j'ai rajouté une fixture pour créer un admin par défautpo
 **Mot de passe :** admin
 
 Bien que le sujet stipule qu'un utilisateur ne doit voir que ses propres observations, nous avons fait le choix de conception d'autoriser les **Administrateurs** à visualiser l'ensemble des observations de la base de données dans la liste, afin de leur permettre d'assurer un rôle de modération.
+
+
+# Extension :
+
+  
+
+## Fonctionalité 1 : Système de Filtrage des Observations
+
+### Description
+
+Cette extension ajoute un système complet de filtrage et de tri pour la liste des observations, permettant aux utilisateurs de rechercher et d'organiser efficacement les données enregistrées.
+
+### Filtres disponibles
+
+  ***Filtre par Animal :***
+
+Liste déroulante affichant tous les animaux de la base de données qui permet de n'afficher que les observations d'une espèce spécifique
+
+  
+***Filtre par Auteur (Admins uniquement) :***
+
+Liste déroulante des utilisateurs ayant créé au moins une observation permet aux administrateurs de consulter les observations d'un utilisateur spécifique.
+
+Non visible pour les utilisateurs standard qui ne voient que leurs propres observations
+
+***Tri par Date :***
+
+  
+Plus récent : affiche les observations les plus récentes en premier (par défaut)
+
+Plus ancien : affiche les observations les plus anciennes en premier
+
+
+***Filtre par Période :***
+
+7 derniers jours
+
+30 derniers jours
+
+3 derniers mois
+
+6 derniers mois
+
+Dernière année
+
+2 dernières années
+
+Toutes (option par défaut)

@@ -1,30 +1,110 @@
 {% extends 'base.html' %}
 {% load django_bootstrap5 %}
-
 {% block content %}
 <div class="d-flex justify-content-between align-items-center mb-4">
     <h1>🔭 Liste des Observations</h1>
     {% if user.is_authenticated %}
-        <a href="{% url 'newObservation' %}" class="btn btn-primary">+ Nouvelle Observation</a>
+    <a href="{% url 'newObservation' %}" class="btn btn-primary">+ Nouvelle Observation</a>
     {% endif %}
 </div>
-<div class="row">
-    {% for observ in observations %}
-    <div class="col-md-6 col-lg-4 mb-4">
-        <div class="card h-100">
-            <div class="card-header d-flex justify-content-between align-items-center">
-                <span class="fw-bold">{{ observ.animal.nom_commun }}</span>
-                <small class="text-muted">{{ observ.date|date:"d/m/Y" }}</small>
+
+<!-- Barre de filtres -->
+<div class="card mb-4">
+    <div class="card-body">
+        <form method="get" action="{% url 'afficherObservations' %}" class="row g-3">
+            <!-- Filtre par animal -->
+            <div class="col-md-3">
+                <label for="animal" class="form-label">Animal</label>
+                <select name="animal" id="animal" class="form-select">
+                    <option value="">Tous les animaux</option>
+                    {% for animal in animals %}
+                    <option value="{{ animal.id }}" {% if request.GET.animal == animal.id|stringformat:"s" %}selected{% endif %}>
+                        {{ animal.nom_commun }}
+                    </option>
+                    {% endfor %}
+                </select>
             </div>
-            <div class="card-body">
-                <p class="card-text text-truncate">{{ observ.description }}</p>
-                <div class="d-flex justify-content-between align-items-center">
-                    <span class="badge bg-info text-dark">Par {{ observ.auteur.username }}</span>
-                    <a href="{% url 'afficherDetailsObservation' observ.id %}" class="btn btn-sm btn-outline-primary">Détails</a>
+
+            <!-- Filtre par auteur (seulement pour superusers) -->
+            {% if user.is_superuser %}
+            <div class="col-md-3">
+                <label for="auteur" class="form-label">Auteur</label>
+                <select name="auteur" id="auteur" class="form-select">
+                    <option value="">Tous les auteurs</option>
+                    {% for auteur in auteurs %}
+                    <option value="{{ auteur.id }}" {% if request.GET.auteur == auteur.id|stringformat:"s" %}selected{% endif %}>
+                        {{ auteur.username }}
+                    </option>
+                    {% endfor %}
+                </select>
+            </div>
+            {% endif %}
+
+            <!-- Tri par date -->
+            <div class="col-md-2">
+                <label for="tri_date" class="form-label">Trier par date</label>
+                <select name="tri_date" id="tri_date" class="form-select">
+                    <option value="-date" {% if request.GET.tri_date == "-date" or not request.GET.tri_date %}selected{% endif %}>
+                        Plus récent
+                    </option>
+                    <option value="date" {% if request.GET.tri_date == "date" %}selected{% endif %}>
+                        Plus ancien
+                    </option>
+                </select>
+            </div>
+
+            <!-- Filtre par période -->
+            <div class="col-md-2">
+                <label for="periode" class="form-label">Période</label>
+                <select name="periode" id="periode" class="form-select">
+                    <option value="">Toutes</option>
+                    <option value="7" {% if request.GET.periode == "7" %}selected{% endif %}>7 derniers jours</option>
+                    <option value="30" {% if request.GET.periode == "30" %}selected{% endif %}>30 derniers jours</option>
+                    <option value="90" {% if request.GET.periode == "90" %}selected{% endif %}>3 derniers mois</option>
+                    <option value="365" {% if request.GET.periode == "365" %}selected{% endif %}>Dernière année</option>
+                </select>
+            </div>
+
+            <!-- Boutons d'action -->
+            <div class="col-md-2 d-flex align-items-end gap-2">
+                <button type="submit" class="btn btn-primary">Filtrer</button>
+                <a href="{% url 'afficherObservations' %}" class="btn btn-outline-secondary">Reset</a>
+            </div>
+        </form>
+
+        <!-- Compteur de résultats -->
+        <div class="mt-3">
+            <span class="badge bg-secondary">{{ observations|length }} observation(s) trouvée(s)</span>
+        </div>
+    </div>
+</div>
+
+<!-- Liste des observations -->
+<div class="row">
+    {% if observations %}
+        {% for observ in observations %}
+        <div class="col-md-6 col-lg-4 mb-4">
+            <div class="card h-100">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <span class="fw-bold">{{ observ.animal.nom_commun }}</span>
+                    <small class="text-muted">{{ observ.date|date:"d/m/Y" }}</small>
+                </div>
+                <div class="card-body">
+                    <p class="card-text text-truncate">{{ observ.description }}</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="badge bg-info text-dark">Par {{ observ.auteur.username }}</span>
+                        <a href="{% url 'afficherDetailsObservation' observ.id %}" class="btn btn-sm btn-outline-primary">Détails</a>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-    {% endfor %}
+        {% endfor %}
+    {% else %}
+        <div class="col-12">
+            <div class="alert alert-info text-center">
+                Aucune observation ne correspond à vos critères de recherche.
+            </div>
+        </div>
+    {% endif %}
 </div>
 {% endblock %}
