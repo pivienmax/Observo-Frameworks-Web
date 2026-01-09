@@ -17,27 +17,19 @@
                             <li class="list-group-item"><strong>Embranchement:</strong> {{ animal.embranchement }}</li>
                             <li class="list-group-item"><strong>Classe:</strong> {{ animal.classe }}</li>
                             <li class="list-group-item"><strong>Ordre:</strong> {{ animal.ordre }}</li>
-                            {% if image_url %}
-                            <img src="{{ image_url }}" alt="{{ animal.nom_savant }}" style="max-height: 300px;">
-                            {% endif %}
-
-                            {% if audio_url %}
-                            <div class="alert alert-info mt-3">
-                                <h5>🎧 Écouter le cri ({{ animal.nom_commun }})</h5>
-                                <audio controls class="w-100">
-                                    <source src="{{ audio_url }}" type="audio/mpeg">
-                                    <source src="{{ audio_url }}" type="audio/ogg">
-                                    Votre navigateur ne supporte pas l'élément audio.
-                                </audio>
-                                <small class="text-muted">Source : Wikimedia Commons</small>
-                            </div>
-                            {% endif %}
+                            <p><strong>Statut de conservation :</strong> {{ animal.statut_conservation }}</p>
                         </ul>
                     </div>
-                    <div class="col-md-6">
-                        <p><strong>Statut de conservation :</strong> {{ animal.statut_conservation }}</p>
-                    </div>
                 </div>
+
+                {% if image_url or audio_url %}
+                <div class="text-center bg-light">
+                    <button type="button" class="btn btn-outline-primary w-100" data-bs-toggle="modal"
+                        data-bs-target="#mediaModal">
+                        📷 Voir Photos & 🎧 Écouter Son
+                    </button>
+                </div>
+                {% endif %}
                 <hr>
                 <h2>Description :</h2>
                 <p>{{ animal.description }}</p>
@@ -60,6 +52,46 @@
                 <a href="{% url 'editAnimal' animal.id %}" class="btn btn-warning">Modifier</a>
                 <a href="{% url 'deleteAnimal' animal.id %}" class="btn btn-danger">Supprimer</a>
                 {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal for Media -->
+<div class="modal fade" id="mediaModal" tabindex="-1" aria-labelledby="mediaModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-light">
+                <h5 class="modal-title" id="mediaModalLabel">{{ animal.nom_commun }} - Média</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+            </div>
+            <div class="modal-body text-center">
+                {% if image_url %}
+                <div class="mb-4">
+                    <h6 class="text-start border-bottom pb-2">📸 Photo</h6>
+                    <img src="{{ image_url }}" class="img-fluid rounded shadow-sm" alt="{{ animal.nom_savant }}"
+                        style="max-height: 60vh;">
+                </div>
+                {% endif %}
+
+                {% if audio_url %}
+                <div class="mt-4">
+                    <h6 class="text-start border-bottom pb-2">🎧 Audio</h6>
+                    <figure class="text-center bg-light p-3 rounded">
+                        <audio controls class="w-100">
+                            <source src="{{ audio_url }}" type="audio/mpeg">
+                            <source src="{{ audio_url }}" type="audio/ogg">
+                            Votre navigateur ne supporte pas l'élément audio.
+                        </audio>
+                        <figcaption class="blockquote-footer mt-2">
+                            Source : <cite title="Source">Wikimedia Commons</cite>
+                        </figcaption>
+                    </figure>
+                </div>
+                {% endif %}
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
             </div>
         </div>
     </div>

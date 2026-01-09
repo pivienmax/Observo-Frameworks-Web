@@ -88,3 +88,22 @@ Dernière année
 2 dernières années
 
 Toutes (option par défaut)
+
+
+## Fonctionalité 2 : Ajout des medias pour les animaux
+
+ ## Description :
+  
+    Pour cette extension, nous avons choisi d'ajouter des medias (photos et audio) pour chaque animal.
+    Ces medias sont stockés sur Wikimedia Commons et sont récupérés via l'API de Wikimedia Commons.
+    Pour la methode, on as choisi de utiliser les vues asynchrone proposè par django pour recuperer les medias
+    sans bloquer le chargement de la page. 
+
+  ## Processus de récupération des medias :
+
+    1. Lorsque l'utilisateur clique sur le bouton "Voir les medias", une requête est envoyée à l'API de Wikimedia Commons.
+    2. L'API renvoie une liste des medias disponibles pour l'animal.
+    3. Les medias sont affichés dans une fenetre modale.
+
+    Le tout est géré par les vues asynchron.
+  
